@@ -1,0 +1,26 @@
+body {
+    background-color: #3e1919;
+}
+#card {
+    background-color: rgb(240, 240, 240);
+    width: 70%;
+    margin: 0 auto;
+    text-align: center;
+}
+#dados {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-left: 100px;
+}
+input{
+    padding: 20px;
+    border-radius: 10px;
+    width: 50%;
+}
+#botao {
+    background-color: rgb(247, 247, 247);
+    color: #3e1919;
+    font-size: x-large;
+}
+
